@@ -1,0 +1,75 @@
+************************************* Invoked: Sun Sep 21 21:58:59 2025
+[0] Arguments: C:\Users\MY PC\Downloads\msys2-x86_64-20241208.exe
+[3] Operations sanity check succeeded.
+[8] Using metadata cache from "C:/Users/MY PC/AppData/Local/cache\\qt-installer-framework\\d75f1c19-3379-3717-ae8d-1404b51494a9"
+[8] Found 0 cached items.
+[8] Language: en-US
+[66] Loaded control script ":/metadata/installer-config/control_js.js"
+[66] Using control script: ":/metadata/installer-config/control_js.js"
+[2186] Fetching latest update information...
+[2199] Loading component scripts...
+[3366] OverwriteTargetDirectory : Warning : You have selected an existing, non-empty directory for installation.
+Note that it will be completely wiped on uninstallation of this application.
+It is not advisable to install into this directory as installation might fail.
+Do you want to continue? Yes|No
+[10208] backup  operation: Mkdir
+[10208] 	- arguments: C:/msys64
+[10208] Done
+[10208] perform  operation: Mkdir
+[10208] 	- arguments: C:/msys64
+[10209] Done
+[10210] Preparing the installation...
+[10210] Install size: 1 components
+[10221] Preparing to unpack components...
+[10223] backup com.msys2.root concurrent operation: Extract
+[10223] 	- arguments: installer://com.msys2.root/20241208msys64.7z, C:/msys64
+[10223] Started
+[13687] Unpacking components...
+[13687] perform com.msys2.root concurrent operation: Extract
+[13687] 	- arguments: installer://com.msys2.root/20241208msys64.7z, C:/msys64
+[13687] Started
+[30357] Installing component MSYS2
+[30358] backup com.msys2.root operation: CreateShortcut
+[30358] 	- arguments: C:/msys64/mingw64.exe, C:\Users\MY PC\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\MSYS2/MSYS2 MINGW64.lnk, iconPath=C:/msys64/mingw64.exe
+[30358] Done
+[30358] perform com.msys2.root operation: CreateShortcut
+[30358] 	- arguments: C:/msys64/mingw64.exe, C:\Users\MY PC\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\MSYS2/MSYS2 MINGW64.lnk
+[30443] Done
+[30443] backup com.msys2.root operation: CreateShortcut
+[30443] 	- arguments: C:/msys64/ucrt64.exe, C:\Users\MY PC\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\MSYS2/MSYS2 UCRT64.lnk, iconPath=C:/msys64/ucrt64.exe
+[30443] Done
+[30444] perform com.msys2.root operation: CreateShortcut
+[30444] 	- arguments: C:/msys64/ucrt64.exe, C:\Users\MY PC\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\MSYS2/MSYS2 UCRT64.lnk
+[30478] Done
+[30478] backup com.msys2.root operation: CreateShortcut
+[30478] 	- arguments: C:/msys64/clang64.exe, C:\Users\MY PC\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\MSYS2/MSYS2 CLANG64.lnk, iconPath=C:/msys64/clang64.exe
+[30478] Done
+[30478] perform com.msys2.root operation: CreateShortcut
+[30478] 	- arguments: C:/msys64/clang64.exe, C:\Users\MY PC\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\MSYS2/MSYS2 CLANG64.lnk
+[30501] Done
+[30502] backup com.msys2.root operation: CreateShortcut
+[30502] 	- arguments: C:/msys64/clangarm64.exe, C:\Users\MY PC\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\MSYS2/MSYS2 CLANGARM64.lnk, iconPath=C:/msys64/clangarm64.exe
+[30502] Done
+[30502] perform com.msys2.root operation: CreateShortcut
+[30502] 	- arguments: C:/msys64/clangarm64.exe, C:\Users\MY PC\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\MSYS2/MSYS2 CLANGARM64.lnk
+[30523] Done
+[30524] backup com.msys2.root operation: CreateShortcut
+[30524] 	- arguments: C:/msys64/msys2.exe, C:\Users\MY PC\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\MSYS2/MSYS2 MSYS.lnk, iconPath=C:/msys64/msys2.exe
+[30524] Done
+[30524] perform com.msys2.root operation: CreateShortcut
+[30524] 	- arguments: C:/msys64/msys2.exe, C:\Users\MY PC\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\MSYS2/MSYS2 MSYS.lnk
+[30547] Done
+[30547] backup com.msys2.root operation: Execute
+[30547] 	- arguments: C:/msys64\usr\bin\bash.exe, --login, -c, exit
+[30547] Done
+[30548] perform com.msys2.root operation: Execute
+[30548] 	- arguments: C:/msys64\usr\bin\bash.exe, --login, -c, exit
+[30670] C:/msys64\\usr\\bin\\bash.exe" started, arguments: "--login -c exit
+[32089] \x1B[H\x1B[2J\x1B[3J
+[32092] Done
+[32100] Writing maintenance tool: "C:/msys64/uninstall.exe.new"
+[32101] Writing maintenance tool.
+[32301] Wrote permissions for maintenance tool.
+[32342] Maintenance tool hard restart: false.
+[32343] Installation finished!
+[39034] starting "C:/msys64/ucrt64.exe" QList()
